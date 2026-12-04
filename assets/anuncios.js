@@ -15,8 +15,8 @@
 (() => {
   const CLIENTE = "ca-pub-4599982617961569";
   const BLOCOS = {
-    meio: "",
-    fim: "",
+    meio: "9229515847", // Site - meio
+    fim: "5658982670", // Site - fim
   };
 
   const espacos = document.querySelectorAll(".anuncio[data-bloco]");
