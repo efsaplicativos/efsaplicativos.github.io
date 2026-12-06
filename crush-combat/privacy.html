@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | Crush Combat — EFS Aplicativos</title>
+  <meta name="description" content="How Crush Combat, the turn-based fighting game by EFS Aplicativos, handles your data: Google Play Games account, online matches on Firebase, progress in saved games, Google AdMob ads and purchases through Google Play.">
+  <link rel="canonical" href="https://efsaplicativos.com.br/crush-combat/privacy.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://efsaplicativos.com.br/crush-combat/privacidade.html">
+  <link rel="alternate" hreflang="en" href="https://efsaplicativos.com.br/crush-combat/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://efsaplicativos.com.br/crush-combat/privacidade.html">
+  <link rel="stylesheet" href="privacidade.css">
+  <link rel="icon" type="image/png" sizes="512x512" href="../images/EfsAplicativos_4.png">
+    <!-- Google AdSense: precisa estar no <head> de todas as páginas -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4599982617961569"
+      crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Skip to content</a>
+<div class="wrap">
+  <nav class="crumb" aria-label="Navigation">
+    <a class="brand" href="../index.html">EFS APLICATIVOS</a>
+    <a href="privacidade.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+    <a href="privacy.html" hreflang="en" lang="en" aria-current="page">English</a>
+    <a href="excluir-conta.html" hreflang="pt-BR">Delete account</a>
+  </nav>
+  <main id="conteudo">
+    <header>
+      <p class="eyebrow">Crush Combat · EFS Aplicativos</p>
+      <h1>Privacy policy</h1>
+      <p class="intro">How Crush Combat handles your data: what stays on your device, what goes to your Google Play Games account, what goes through our online match database, and what ads and purchases use.</p>
+      <p class="meta">Android app: <code>com.efsAplicativos.crushcombat</code><br>Last updated: December 6, 2026.</p>
+    </header>
+    <div class="notice">In short: the tutorial and training against the bot work without an account. To play with friends and keep your progress in the cloud, the game uses your Google Play Games account: it receives your Play Games profile ID and name, never your email address or password. The game shows Google AdMob ads and offers optional purchases through Google Play. EFS Aplicativos does not sell personal data.</div>
+    <section aria-labelledby="on-device">
+      <h2 id="on-device">1. What stays on your device</h2>
+      <p>Your player profile (coins, gems, unlocked fighters and looks, purchases, level, experience and trophies), your settings (sound effects, music, vibration and language), whether the tutorial is done and the log of your latest matches (section 5) are stored on the device. Uninstalling the game or clearing the app's data in the Android settings deletes this information from the device.</p>
+      <p>If Android backup is turned on for your Google account, Android may include this data in the device backup, as it does for other apps. This is controlled in the Android settings, not in the game.</p>
+    </section>
+    <section aria-labelledby="account">
+      <h2 id="account">2. Google Play Games account</h2>
+      <p>You sign in with the <strong>Sign in with Play Games</strong> button or when you choose a mode that needs an account, such as playing with a friend. Without signing in, the tutorial and training against the bot work normally, and your progress stays only on the device.</p>
+      <p>When you sign in, Google gives the game your <strong>player ID</strong> and your <strong>Play Games profile name</strong>. With them, the game creates your account in <strong>Firebase Authentication</strong> (a Google service used by EFS Aplicativos), which stores an account identifier, the Play Games ID, the profile name and the dates the account was created and last used. The game does not ask for or receive your email address, phone number or password.</p>
+    </section>
+    <section aria-labelledby="cloud">
+      <h2 id="cloud">3. Cloud progress and leaderboards</h2>
+      <p>While you are signed in, a copy of your player profile (coins, gems, unlocked fighters and looks, purchases, level, experience and trophies) is kept in <strong>Google Play Games saved games</strong>, in an area of your Google account's Google Drive that only the game uses. This brings your progress back when you reinstall the game or change devices. This copy stays in your Google account, not on an EFS Aplicativos server.</p>
+      <p>Your level and trophies also go to the Play Games <strong>leaderboards</strong>. On the leaderboards, other players see your Play Games profile name and avatar, according to your profile's visibility settings.</p>
+      <p>To delete this game's saved games and scores, use the Google Play Games settings on your device (delete the data of a game). What Google does with this data follows the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+    </section>
+    <section aria-labelledby="online">
+      <h2 id="online">4. Online matches and friend rooms</h2>
+      <p>Matches between players (currently, the friend room with a 6-digit code) go through <strong>Firebase Realtime Database</strong>, the Google database used by the game. To set up the room and keep the fight in sync, it stores:</p>
+      <ul>
+        <li>your account identifier, your Play Games profile name, the fighter you chose, your level, your trophies and the version of the game rules;</li>
+        <li>the room code, when the room was created, each turn's moves, whether each player is connected, the result of the fight and the rematch request.</li>
+      </ul>
+      <p>Your opponent sees your profile name, fighter, level and trophies. Friend rooms are just for fun: they give no coins or trophies.</p>
+    </section>
+    <section aria-labelledby="match-log">
+      <h2 id="match-log">5. Match log (diagnostics)</h2>
+      <p>After each fight, the game writes a summary of the match on the device and, while you are signed in, sends that summary to Firebase Realtime Database, linked to your account. The summary contains: date and time, game version, device model, mode (tutorial, training or online), type of opponent (easy, medium or hard bot, or a player), room, fighters, result, winner, why the fight ended, duration, number of moves and any sync failures or abandonment.</p>
+      <p>These records are used to find bugs, balance the fighters and fix connection problems. Crush Combat does not use usage analytics or crash reporting tools such as Firebase Analytics or Crashlytics.</p>
+    </section>
+    <section aria-labelledby="ads">
+      <h2 id="ads">6. Ads (Google AdMob)</h2>
+      <p>The game shows full-screen ads between fights (never in the middle of a fight) and offers, if you want it, a rewarded video that doubles the coins from a fight. The ads are provided by <strong>Google AdMob</strong>. To show and measure ads and to prevent fraud, AdMob collects and processes, as an independent controller, data such as the <strong>advertising ID</strong> and other device identifiers, <strong>approximate location</strong> (from the IP address), interactions with the ads, and device performance and crash data. Depending on your choices and the law where you live, ads may be personalized.</p>
+      <ul>
+        <li>Where the law requires consent (for example, in the European Economic Area and the United Kingdom), the game shows Google's consent message when it opens, and you can change your choice at any time in <strong>Settings &gt; Ad privacy</strong>, inside the game.</li>
+        <li>On Android, you can reset or delete your advertising ID and control personalization in <strong>Settings &gt; Google &gt; Ads</strong> and in <strong>Settings &gt; Privacy &gt; Ads privacy</strong>, depending on your system version.</li>
+        <li>Any purchase made with money in the game (including No Ads) removes the ads between fights. The rewarded video remains available and always optional.</li>
+      </ul>
+      <p>Learn more in <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from sites or apps that use our services</a> and in the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+    </section>
+    <section aria-labelledby="purchases">
+      <h2 id="purchases">7. In-game purchases</h2>
+      <p>The game is free and has optional purchases (coins, gems, packs, looks and No Ads). Purchases are made on Google Play's own screen: the game never sees your payment details. Google only tells the game which product was bought, so the item can be delivered.</p>
+      <p>The game talks to Google Play through Unity's purchasing library (Unity In-App Purchasing), which is built into the game. According to Unity, this library collects and sends to Unity, encrypted, data to make purchases work and to measure its performance: approximate location (from the IP address), device and installation identifiers, the history of purchases made through the library, crash logs, and diagnostic and performance data. What Unity does with this data follows the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>, and what Google does with purchase data follows the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>.</p>
+    </section>
+    <section aria-labelledby="services">
+      <h2 id="services">8. Services used and sharing</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Purpose</th><th scope="col">Service</th><th scope="col">Data</th></tr></thead>
+          <tbody>
+            <tr><td>Sign-in, saved games and leaderboards</td><td>Google Play Games (Google)</td><td>Sections 2 and 3</td></tr>
+            <tr><td>Game account, online matches and match log</td><td>Firebase Authentication and Firebase Realtime Database (Google)</td><td>Sections 2, 4 and 5</td></tr>
+            <tr><td>Ads and consent message</td><td>Google AdMob and Google's consent messaging platform</td><td>Section 6</td></tr>
+            <tr><td>Purchases</td><td>Google Play and Unity In-App Purchasing</td><td>Section 7</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>EFS Aplicativos does not sell personal data and does not share it with other companies beyond the services above, which process the data to provide their service to the game or, for ads and purchases, also as independent controllers under their own policies. Data may be disclosed to authorities when the law requires it. As with any connection, these services also receive the device's IP address. Google and Unity servers may be located outside Brazil; in that case, the transfer follows the safeguards in these services' policies and in the law.</p>
+    </section>
+    <section aria-labelledby="security">
+      <h2 id="security">9. Security</h2>
+      <p>All of the game's communication with these services is encrypted in transit. The match database requires sign-in and has access rules that limit what each account can read and write. No system is completely secure, but EFS Aplicativos keeps access to the data limited to what is needed to run the game.</p>
+    </section>
+    <section aria-labelledby="retention">
+      <h2 id="retention">10. How long data is kept</h2>
+      <ul>
+        <li><strong>On the device:</strong> until you uninstall the game or clear the app's data.</li>
+        <li><strong>Game account, rooms and match log (Firebase):</strong> as long as they are needed for online play and to fix problems. They are deleted when you request account deletion, and EFS Aplicativos also deletes old records that are no longer needed.</li>
+        <li><strong>Saved games and leaderboards (Play Games):</strong> kept in your Google account until you delete them in the Play Games settings.</li>
+        <li><strong>Ads and purchases:</strong> follow the retention periods in Google's and Unity's policies.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="rights">
+      <h2 id="rights">11. Your rights and account deletion</h2>
+      <p>Under Brazil's General Data Protection Law (Lei nº 13.709/2018) and equivalent laws, such as the GDPR, you can ask for confirmation that we process your data, access to it, correction, anonymization, blocking or deletion, portability, information about sharing, and withdrawal of consent. Requests are handled by email at <a href="mailto:efsaplicativos@hotmail.com">efsaplicativos@hotmail.com</a>, after confirming that the account is yours.</p>
+      <p>To delete your game account and the data linked to it, see <a href="excluir-conta.html" hreflang="pt-BR">Delete your account and data</a> (in Portuguese; you can write to us in English). You can also delete the game's data in Google Play Games, clear the app's data on Android and reset your advertising ID yourself.</p>
+    </section>
+    <section aria-labelledby="permissions">
+      <h2 id="permissions">12. Permissions</h2>
+      <ul>
+        <li>Internet and network state: for online matches, the account, the cloud, ads and purchases.</li>
+        <li>Google Play billing: for in-game purchases.</li>
+        <li>Advertising ID and Android's ad APIs (ID, attribution and topics): used by Google AdMob, as described in section 6.</li>
+        <li>Vibration: for vibration during fights, which can be turned off in the game settings.</li>
+        <li>Other technical permissions declared by the Google libraries included in the game, for background tasks and to identify where the game was installed from.</li>
+      </ul>
+      <p>The game does not ask for precise location, camera, microphone, contacts or file access, and it does not show notifications.</p>
+    </section>
+    <section aria-labelledby="children">
+      <h2 id="children">13. Children</h2>
+      <p>Crush Combat is not directed at children under 13 and does not ask anyone's age. If you are the parent or guardian of a child under 13 who used the game with an account, write to <a href="mailto:efsaplicativos@hotmail.com">efsaplicativos@hotmail.com</a> and we will delete the data.</p>
+    </section>
+    <section aria-labelledby="changes">
+      <h2 id="changes">14. Changes to this policy</h2>
+      <p>If the game starts handling data in a different way, this page will be updated before the new version is released, with the new date at the top.</p>
+    </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">15. Contact</h2>
+      <p>EFS Aplicativos is responsible for Crush Combat and for the data processed in the match database. Privacy questions and requests: <a href="mailto:efsaplicativos@hotmail.com">efsaplicativos@hotmail.com</a>. See also the <a href="../termos/" hreflang="pt-BR">Terms of use</a> (in Portuguese).</p>
+    </section>
+  </main>
+  <footer>
+    <p><strong>EFS Aplicativos · Crush Combat</strong><br>Contact: <a href="mailto:efsaplicativos@hotmail.com">efsaplicativos@hotmail.com</a></p>
+    <div class="footer-links"><a href="privacidade.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="privacy.html" hreflang="en" lang="en" aria-current="page">English</a><a href="excluir-conta.html" hreflang="pt-BR">Delete account</a></div>
+  </footer>
+</div>
+</body>
+</html>
