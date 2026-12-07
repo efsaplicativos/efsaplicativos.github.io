@@ -111,6 +111,12 @@ O endereço de cada app vem do bloco `aside.cta-app` da página dele em `_fonte/
 financeira RPN não tem app, então não tem botão. Ao criar um jogo ou ferramenta novo, que tenha app,
 acrescente o botão nos três lugares.
 
+Jogos que só existem como app, sem versão no navegador (Space Battle X, Tower Defence War e Lance Certo),
+aparecem no catálogo e nos destaques da página inicial e na seção "Só no celular", no fim de
+`_fonte/paginas/jogos/index.html`. Os cartões desses jogos têm só o botão da loja, sem "Jogar online".
+Quando um jogo novo for publicado no Google Play, acrescente um cartão nesses lugares e atualize a
+contagem de apps da página inicial (aparece três vezes).
+
 ## 7. Domínio e DNS
 
 - O domínio está registrado no **Registro.br**, com o DNS do próprio Registro.br no modo avançado.
