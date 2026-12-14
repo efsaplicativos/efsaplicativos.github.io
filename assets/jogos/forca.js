@@ -81,14 +81,19 @@
   });
 
   $("#fc-novo").addEventListener("click", novo);
-  seletorTema.addEventListener("change", novo);
+  seletorTema.addEventListener("change", () => {
+    novo();
+    // Solta o foco do seletor para o teclado voltar a chutar letras, e não a trocar o tema
+    seletorTema.blur();
+  });
 
   document.addEventListener("keydown", (evento) => {
     if (evento.ctrlKey || evento.metaKey || evento.altKey) return;
     if (document.activeElement === seletorTema) return;
-    const letra = evento.key.toUpperCase();
-    if (!/^[A-Z]$/.test(letra) || letra.length !== 1) return;
     if (evento.key.length !== 1) return;
+    // Ç e letras acentuadas valem pela letra sem acento, como no teclado da tela
+    const letra = evento.key.normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase();
+    if (!/^[A-Z]$/.test(letra)) return;
     tentar(letra);
   });
 

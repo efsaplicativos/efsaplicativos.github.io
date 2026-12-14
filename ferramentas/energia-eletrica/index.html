@@ -38,7 +38,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&amp;family=Nunito:wght@400..800&amp;display=swap"
     />
-    <link rel="stylesheet" href="/site.css?v=ac36ff2eeb30" />
+    <link rel="stylesheet" href="/site.css?v=705fdc75d430" />
     <link rel="stylesheet" href="/assets/web.css?v=bbcc7b941a52" />
     
     <script src="/assets/estatisticas.js?v=da0036a12f2f" async></script>
@@ -68,7 +68,7 @@
           href="/"
           aria-label="EFS Aplicativos — página inicial"
           ><img
-            src="/images/EfsAplicativos_4.png"
+            src="/images/EfsAplicativos_4-128.webp?v=d0bcabe228b9"
             alt=""
             width="64"
             height="64"
@@ -167,7 +167,7 @@
 <aside class="indicacao" data-indicacao="energia-eletrica" hidden></aside>
 
 <article class="texto">
-  <h2>Como preencher: um exemplo passo a passo</h2>
+  <h2>Exemplo: quanto custa o banho de chuveiro elétrico</h2>
   <p>
     <strong>Problema:</strong> "Um chuveiro de 5.500 W fica ligado meia hora por dia. Quanto ele custa
     por mês, com o kWh a R$ 0,90?"
@@ -190,14 +190,123 @@
     <strong>R$ 74,25</strong> no mês. Em um ano, a projeção passa de R$ 900,00.
   </p>
   <p>
+    Numa casa de quatro pessoas, com banhos de 15 minutos, o chuveiro fica ligado uma hora por dia: o
+    gasto dobra para 165 kWh e R$ 148,50 no mês. O preço de R$ 0,90 por kWh é só o valor de exemplo
+    da calculadora; use sempre o da sua conta.
+  </p>
+  <p>
     <button type="button" class="button secondary" data-exemplo="chuveiro">Preencher com este exemplo</button>
   </p>
 
   <h2>Como a conta funciona</h2>
   <p class="formula">kWh = (potência em W ÷ 1000) × horas por dia × dias</p>
+  <p class="formula">custo = kWh × preço do kWh</p>
   <p>
     A potência em watts dividida por mil dá o consumo em quilowatts; multiplicando pelas horas de uso
     chega-se ao kWh do período. O custo é esse valor vezes o preço do kWh da distribuidora.
+  </p>
+  <p>
+    O watt mede a potência, o ritmo em que o aparelho usa energia. O quilowatt-hora (kWh) mede a
+    energia gasta: é o que um aparelho de 1.000 W consome em uma hora, ou um de 100 W em dez horas. É
+    essa a unidade que o medidor registra e que aparece na conta de luz.
+  </p>
+  <p>
+    Além do custo no período, o resultado mostra o consumo e o custo por dia e uma projeção para o
+    ano, que repete o mesmo uso nos 365 dias. O campo de dias aceita até 365; vazio, a conta usa 30.
+  </p>
+
+  <h2>Segundo exemplo: lâmpadas LED ou incandescentes</h2>
+  <p>
+    Uma casa tem 10 lâmpadas acesas 5 horas por dia. Para somar aparelhos iguais, multiplique a
+    potência pela quantidade. Com lâmpadas LED de 9 W, a potência total é 90 W:
+    90 ÷ 1000 × 5 × 30 = <strong>13,5 kWh</strong>, ou R$ 12,15 no mês com o kWh a R$ 0,90. Com
+    lâmpadas incandescentes de 60 W, que iluminam mais ou menos o mesmo, seriam 600 W, 90 kWh e
+    <strong>R$ 81,00</strong> no mês. Em um ano, a diferença passa de R$ 800,00.
+  </p>
+
+  <h2>Potência aproximada de aparelhos comuns</h2>
+  <p>
+    As faixas abaixo servem só para ter uma ideia. A potência muda bastante entre modelos, tamanhos e
+    marcas: para um cálculo de verdade, confira a etiqueta, o manual ou a página do fabricante.
+  </p>
+  <h3 class="table-title" id="tabela-potencias">Faixas aproximadas de potência</h3>
+  <div class="table-wrap">
+    <table class="data" aria-labelledby="tabela-potencias">
+      <thead>
+        <tr><th scope="col">Aparelho</th><th scope="col">Potência aproximada</th><th scope="col">Observação</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Chuveiro elétrico</td><td>3.500 a 7.500 W</td><td>menor na posição verão</td></tr>
+        <tr><td>Ar-condicionado de 9.000 a 12.000 BTU</td><td>700 a 1.400 W</td><td>o compressor desliga ou reduz a força</td></tr>
+        <tr><td>Geladeira</td><td>100 a 300 W</td><td>só com o motor ligado</td></tr>
+        <tr><td>Micro-ondas</td><td>1.000 a 1.600 W</td><td>use a potência de consumo, não a de saída</td></tr>
+        <tr><td>Air fryer</td><td>1.200 a 2.000 W</td><td>a resistência liga e desliga</td></tr>
+        <tr><td>Ferro de passar</td><td>1.000 a 2.000 W</td><td>a resistência liga e desliga</td></tr>
+        <tr><td>Secador de cabelo</td><td>1.000 a 2.200 W</td><td>depende da posição de calor</td></tr>
+        <tr><td>Máquina de lavar roupa</td><td>300 a 800 W</td><td>sem aquecer a água</td></tr>
+        <tr><td>Televisor LED</td><td>40 a 150 W</td><td>cresce com o tamanho da tela</td></tr>
+        <tr><td>Computador de mesa com monitor</td><td>100 a 400 W</td><td>mais nos computadores para jogos</td></tr>
+        <tr><td>Notebook</td><td>20 a 90 W</td><td>a fonte indica o máximo</td></tr>
+        <tr><td>Ventilador</td><td>40 a 150 W</td><td>depende do tamanho e da velocidade</td></tr>
+        <tr><td>Lâmpada LED</td><td>5 a 15 W</td><td>por lâmpada</td></tr>
+        <tr><td>Roteador de internet</td><td>5 a 15 W</td><td>fica ligado 24 horas</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Se a etiqueta mostrar só a tensão (V) e a corrente (A), multiplique uma pela outra para estimar a
+    potência: 127 V × 10 A dá cerca de 1.270 W. Em aparelhos com motor, o resultado tende a ficar um
+    pouco acima do consumo real. A <a href="/ferramentas/lei-de-ohm/">calculadora de Lei de Ohm</a>
+    também faz essa conta.
+  </p>
+
+  <h2>Aparelhos que ligam e desligam sozinhos</h2>
+  <p>
+    Geladeira, freezer, ar-condicionado, ferro de passar e air fryer não usam a potência máxima o tempo
+    todo: um termostato liga e desliga o motor ou a resistência para manter a temperatura. Se você
+    informar 24 horas por dia com a potência da etiqueta, o resultado sai bem acima do real.
+  </p>
+  <p>
+    Na geladeira e no freezer, o dado mais confiável é a etiqueta de eficiência do Inmetro, a de faixas
+    coloridas com letras, que informa o consumo em kWh por mês medido em teste padronizado. Multiplique
+    esse número pelo preço do kWh. No ar-condicionado, informe as horas em que ele fica ligado e trate o
+    resultado como um teto: em dias amenos, o gasto real costuma ser menor.
+  </p>
+
+  <h2>Onde achar o preço do kWh na conta de luz</h2>
+  <p>
+    Cada distribuidora organiza a fatura do seu jeito, mas quase todas trazem estas informações:
+  </p>
+  <ul>
+    <li><strong>Consumo do mês:</strong> em kWh, a diferença entre a leitura atual e a anterior do medidor.</li>
+    <li><strong>Tarifa:</strong> o preço de cada kWh, muitas vezes dividido em TUSD (uso da rede de distribuição) e TE (a energia em si). Se a conta mostrar o valor sem e com tributos, use na calculadora a soma de TUSD e TE com tributos.</li>
+    <li><strong>Tributos:</strong> ICMS, que é estadual, e PIS/Cofins, federais. Eles aumentam o preço final de cada kWh.</li>
+    <li><strong>Bandeira tarifária:</strong> verde, amarela ou vermelha. Na verde não há acréscimo; na amarela e na vermelha, cada kWh fica mais caro naquele mês, porque gerar energia ficou mais caro. A Aneel define a bandeira de cada mês.</li>
+    <li><strong>Iluminação pública:</strong> contribuição da prefeitura cobrada junto com a conta, com regras de cada cidade. Não faz parte do preço do kWh.</li>
+  </ul>
+  <p>
+    Um atalho: divida o valor da energia pelo consumo do mesmo mês. R$ 180,00 por 200 kWh, por
+    exemplo, dá R$ 0,90 por kWh, já com tributos e bandeira. Antes, desconte o que não é energia, como
+    iluminação pública e serviços cobrados na fatura. Em meses de consumo muito baixo, a conta pode ter
+    um valor mínimo, e a divisão deixa de refletir o preço real.
+  </p>
+
+  <h2>Como gastar menos energia</h2>
+  <ul>
+    <li><strong>Chuveiro:</strong> pela potência alta, costuma pesar muito na conta. Banhos mais curtos e a posição verão nos dias quentes fazem diferença rápida.</li>
+    <li><strong>Geladeira:</strong> não guarde comida quente, abra a porta só o necessário, confira se a borracha veda bem e deixe espaço atrás para o ar circular.</li>
+    <li><strong>Ar-condicionado:</strong> mantenha portas e janelas fechadas, limpe os filtros com frequência e evite a temperatura mais baixa do controle: quanto mais fria a regulagem, mais o compressor trabalha.</li>
+    <li><strong>Ferro e máquina de lavar:</strong> junte bastante roupa e use de uma vez; na máquina, com a carga completa indicada no manual.</li>
+    <li><strong>Na compra:</strong> compare o consumo em kWh da etiqueta do Inmetro entre aparelhos parecidos.</li>
+  </ul>
+
+  <h2>O gasto em stand-by</h2>
+  <p>
+    Muitos aparelhos consomem um pouco mesmo desligados pelo controle: televisor, receptor de TV,
+    micro-ondas com relógio e carregadores na tomada. Cada um gasta poucos watts, mas 24 horas por dia.
+    Informe a potência em espera (às vezes está no manual) e 24 horas por dia: com 5 W, são 3,6 kWh e
+    cerca de R$ 3,24 por mês com o kWh a R$ 0,90. Cinco aparelhos assim somam R$ 16,20. Tirar da
+    tomada o que fica dias sem uso, ou usar um filtro de linha com interruptor, elimina esse gasto.
   </p>
 
   <h2>Perguntas frequentes</h2>
@@ -207,11 +316,17 @@
     controle de temperatura, como chuveiro e ar-condicionado, variam a potência — use a maior, para
     não subestimar o gasto.
   </p>
+  <h3>Como informar minutos ou um aparelho usado só alguns dias?</h3>
+  <p>
+    Divida os minutos por 60: 15 minutos são 0,25 h e 45 minutos, 0,75 h. Para um aparelho usado só
+    alguns dias, faça a média por dia e mantenha 30 dias no período: uma máquina de lavar ligada duas
+    vezes por semana, uma hora de cada vez, dá 2 ÷ 7 ≈ 0,29 h por dia. Assim a projeção anual continua
+    certa.
+  </p>
   <h3>A conta do site bate com a da distribuidora?</h3>
   <p>
-    Deve ficar próxima, mas a fatura inclui bandeiras tarifárias, impostos e outros componentes. Use a
-    tarifa final, com tributos, e lembre que o consumo vem em kWh na conta — divida o valor pela
-    quantidade para achar o seu preço real.
+    Deve ficar próxima se você usar a tarifa final, com tributos e bandeira. O uso real muda de um dia
+    para o outro, enquanto a calculadora considera o mesmo tempo todos os dias.
   </p>
 </article>
 

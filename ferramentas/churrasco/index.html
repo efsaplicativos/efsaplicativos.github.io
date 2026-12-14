@@ -38,7 +38,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&amp;family=Nunito:wght@400..800&amp;display=swap"
     />
-    <link rel="stylesheet" href="/site.css?v=ac36ff2eeb30" />
+    <link rel="stylesheet" href="/site.css?v=705fdc75d430" />
     <link rel="stylesheet" href="/assets/web.css?v=bbcc7b941a52" />
     
     <script src="/assets/estatisticas.js?v=da0036a12f2f" async></script>
@@ -68,7 +68,7 @@
           href="/"
           aria-label="EFS Aplicativos — página inicial"
           ><img
-            src="/images/EfsAplicativos_4.png"
+            src="/images/EfsAplicativos_4-128.webp?v=d0bcabe228b9"
             alt=""
             width="64"
             height="64"
@@ -166,7 +166,7 @@
 <aside class="indicacao" data-indicacao="churrasco" hidden></aside>
 
 <article class="texto">
-  <h2>Como preencher: um exemplo passo a passo</h2>
+  <h2>Exemplo: churrasco de domingo para 8 adultos e 4 crianças</h2>
   <p>
     <strong>Problema:</strong> "Vão 8 adultos e 4 crianças ao churrasco de domingo. Quanto comprar?"
   </p>
@@ -191,12 +191,96 @@
   </p>
 
   <h2>As porções usadas</h2>
+  <p>
+    A calculadora usa porções comuns de churrasco caseiro, pensadas para uma refeição. A carne e a
+    bebida dependem do perfil escolhido:
+  </p>
+  <h3 class="table-title" id="tabela-perfis">Porções por perfil</h3>
+  <div class="table-wrap">
+    <table class="data" aria-labelledby="tabela-perfis">
+      <thead>
+        <tr><th scope="col">Perfil</th><th scope="col">Carne por adulto</th><th scope="col">Carne por criança</th><th scope="col">Bebida por adulto</th><th scope="col">Bebida por criança</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Clássico</td><td>400 g</td><td>200 g</td><td>500 ml</td><td>300 ml</td></tr>
+        <tr><td>Com osso</td><td>500 g</td><td>250 g</td><td>500 ml</td><td>300 ml</td></tr>
+        <tr><td>Mais leve</td><td>300 g</td><td>150 g</td><td>400 ml</td><td>250 ml</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Os outros itens são iguais nos três perfis:</p>
   <ul>
-    <li><strong>Carne:</strong> 400 g por adulto no perfil clássico, 500 g com osso e 300 g no mais leve. Criança conta metade.</li>
-    <li><strong>Acompanhamentos:</strong> 150 g por pessoa (farofa, maionese, pão de alho).</li>
-    <li><strong>Bebida:</strong> 500 ml por adulto e 300 ml por criança (400 ml e 250 ml no perfil mais leve).</li>
-    <li><strong>Carvão:</strong> cerca de metade do peso da carne.</li>
+    <li><strong>Acompanhamentos:</strong> 150 g por pessoa, adulto ou criança (farofa, maionese, pão de alho).</li>
+    <li><strong>Carvão:</strong> metade do peso da carne, ou 1 kg para cada 2 kg.</li>
     <li><strong>Sal grosso:</strong> 10 g por quilo de carne.</li>
+  </ul>
+  <p>
+    A linha "Por pessoa" do resultado é a carne total dividida por todos os convidados. Com crianças na
+    conta, ela fica abaixo da porção de adulto, porque cada criança conta metade.
+  </p>
+
+  <h2>Outro exemplo: costela e asinha para 18 pessoas</h2>
+  <p>
+    <strong>Problema:</strong> "São 12 adultos e 6 crianças, e o cardápio tem costela e asinha de
+    frango. Quanto comprar?"
+  </p>
+  <p>
+    Escolha o perfil <strong>Com osso</strong>: 12 × 500 g + 6 × 250 g = <strong>7,5 kg de
+    carne</strong>, cerca de 417 g por pessoa. Para 18 pessoas, são 2,7 kg de acompanhamento
+    (18 × 150 g). A bebida soma 12 × 500 ml + 6 × 300 ml = 7,8 L. O carvão sai em
+    <strong>3,75 kg</strong> e o sal grosso, em 75 g. Como o carvão é vendido em sacos de peso fixo,
+    arredonde para o saco acima.
+  </p>
+
+  <h2>Cortes mais comuns e quanto rendem</h2>
+  <p>
+    Nos churrascos brasileiros, os cortes bovinos mais lembrados são picanha, alcatra, maminha,
+    fraldinha, contrafilé, cupim e costela. Completam a grelha a linguiça, o frango (coxa, sobrecoxa,
+    asa e coração) e a carne de porco, como costelinha, lombo e panceta.
+  </p>
+  <p>
+    O peso comprado não é o peso que chega ao prato: toda carne perde água e gordura no fogo, e os
+    cortes com osso ainda têm a parte que não se come.
+  </p>
+  <ul>
+    <li><strong>Sem osso e com pouca gordura</strong>, como alcatra, maminha e fraldinha: são os que mais rendem por quilo.</li>
+    <li><strong>Com capa de gordura</strong>, como picanha e cupim: perdem parte do peso com a gordura que derrete.</li>
+    <li><strong>Com osso</strong>, como costela, asa e costelinha: rendem menos carne por quilo. É para eles que existe o perfil Com osso.</li>
+    <li><strong>Linguiça e coração de frango</strong> assam rápido e costumam sair primeiro, enquanto as peças maiores ficam no fogo.</li>
+  </ul>
+  <p>
+    Variar os cortes também ajuda no orçamento: linguiça e frango costumam custar menos por quilo do
+    que os cortes bovinos nobres. Para comparar bandejas de tamanhos diferentes, use a calculadora de
+    <a href="/ferramentas/preco-por-quilo/">preço por quilo</a>.
+  </p>
+
+  <h2>Quando ajustar a conta</h2>
+  <ul>
+    <li><strong>Adolescentes:</strong> costumam comer como adultos; coloque-os no campo Adultos. Bebês que ainda não comem carne podem ficar fora da conta.</li>
+    <li><strong>Churrasco longo:</strong> se a festa vai do almoço até a noite, ou se os convidados ficam para jantar, some alguns adultos extras ou troque o perfil Mais leve pelo Clássico.</li>
+    <li><strong>Muitos acompanhamentos:</strong> com arroz, vinagrete, salada, mandioca e pão de alho à vontade, a carne rende mais e o perfil Mais leve costuma bastar. Se for só farofa e pão, fique no Clássico.</li>
+    <li><strong>Bebida:</strong> a conta é um total que inclui água, refrigerante, suco e o que mais for servido. Em dias muito quentes, reforce a água. O gelo não entra no cálculo: compre à parte, para as bebidas e para a caixa térmica.</li>
+  </ul>
+
+  <h2>Carvão: por que metade do peso da carne</h2>
+  <p>
+    O carvão precisa manter brasa firme do primeiro ao último espeto. Linguiça e frango em pedaços
+    assam rápido; costela e cupim ficam horas na grelha e consomem bem mais. A regra de 1 kg de carvão
+    para cada 2 kg de carne é uma média para um churrasco comum. Vento, churrasqueira aberta e carvão
+    úmido aumentam o consumo: guarde o saco em lugar seco e tenha um extra para churrascos longos.
+  </p>
+  <p>
+    Para acender, use acendedor próprio para churrasqueira ou álcool em gel antes de pôr fogo, e nunca
+    jogue álcool líquido em brasa acesa: a chama pode voltar e queimar quem está perto.
+  </p>
+
+  <h2>Cuidados com a carne</h2>
+  <ul>
+    <li>Descongele a carne na geladeira, de um dia para o outro, e não em cima da pia.</li>
+    <li>Até a hora de ir para a grelha, mantenha a carne crua na geladeira ou numa caixa térmica com gelo, longe do sol.</li>
+    <li>Use tábua, faca e travessa diferentes para carne crua e carne pronta.</li>
+    <li>Frango e linguiça devem assar por completo, sem partes cruas ou rosadas por dentro.</li>
+    <li>Não deixe carne pronta por horas em temperatura ambiente, principalmente em dia quente. Sirva aos poucos, conforme sai da grelha, e guarde as sobras na geladeira assim que o churrasco acabar.</li>
   </ul>
 
   <h2>Perguntas frequentes</h2>
@@ -207,9 +291,21 @@
   </p>
   <h3>E se sobrar carne?</h3>
   <p>
-    Melhor sobrar do que faltar, mas dá para ajustar: reduza o perfil para "mais leve" ou conte as
-    crianças como meia porção na conversa com o açougue. Como acompanhamento enche, ter farofa e pão
-    à vontade também diminui a carne necessária.
+    Melhor sobrar do que faltar, e a sobra é fácil de aproveitar: guardada em pote fechado na
+    geladeira, vira farofa, recheio de sanduíche ou arroz com carne. Se costuma sobrar muito, use o
+    perfil "Mais leve" da próxima vez ou reforce os acompanhamentos, que enchem e diminuem a carne
+    necessária.
+  </p>
+  <h3>E quem não come carne?</h3>
+  <p>
+    Deixe essas pessoas fora da conta e acrescente por conta própria a bebida e os 150 g de
+    acompanhamento de cada uma, além do que vão comer no lugar da carne, como queijo coalho e legumes
+    na grelha.
+  </p>
+  <h3>Como transformar o resultado em lista de compras?</h3>
+  <p>
+    Passe os itens para a <a href="/ferramentas/lista-de-compras/">lista de compras</a> do site, que
+    guarda a lista no navegador, deixa marcar o que já está no carrinho e soma o total com os preços.
   </p>
 </article>
 

@@ -72,14 +72,85 @@ app: Forca | GameApplication
     No computador dá para usar o teclado — basta digitar a letra. No celular, toque nas teclas da tela.
     A dica fica sempre visível acima da palavra, e nenhuma letra conta duas vezes.
   </p>
+  <p>
+    A forca já aparece montada no início. Cada erro acrescenta uma parte do boneco: a cabeça, o corpo,
+    os dois braços e as duas pernas. Abaixo da palavra, um contador mostra quantos erros você já tem.
+    As teclas usadas ficam verdes quando a letra está na palavra e vermelhas quando não está.
+  </p>
+
+  <h2>Os cinco temas</h2>
+  <p>
+    O tema escolhido define a lista de onde a palavra é sorteada, e cada palavra tem a sua própria
+    dica, uma pista curta sobre ela. As listas reúnem palavras do dia a dia, fáceis de reconhecer por
+    crianças e adultos.
+  </p>
+  <h3 class="table-title" id="tabela-temas">Palavras em cada tema</h3>
+  <div class="table-wrap">
+    <table class="data" aria-labelledby="tabela-temas">
+      <thead>
+        <tr><th scope="col">Tema</th><th scope="col">Palavras</th><th scope="col">Tamanho</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Animais</td><td>8</td><td>5 a 9 letras</td></tr>
+        <tr><td>Frutas</td><td>7</td><td>4 a 10 letras</td></tr>
+        <tr><td>Países</td><td>7</td><td>5 a 9 letras</td></tr>
+        <tr><td>Profissões</td><td>7</td><td>7 a 11 letras</td></tr>
+        <tr><td>Objetos de casa</td><td>7</td><td>7 a 11 letras</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    São 36 palavras ao todo. Algumas têm acento ou til: durante a rodada elas aparecem sem acento, e a
+    grafia correta é mostrada na mensagem final, quando você acerta ou quando os erros acabam.
+  </p>
+  <p>
+    Profissões e Objetos de casa têm as palavras mais longas. Parece mais difícil, mas na forca costuma
+    ser o contrário: uma palavra longa tem mais letras diferentes, então cada chute tem mais chance de
+    acertar alguma, e cada acerto revela mais da palavra. As palavras curtas, de 4 ou 5 letras,
+    costumam ser as mais traiçoeiras, porque deixam poucas pistas para adivinhar o resto.
+  </p>
 
   <h2>Dicas para acertar mais</h2>
+  <p>
+    Em textos em português, as letras mais frequentes costumam ser A, E e O, seguidas de S, R, I, N,
+    D, M, U e T. Já K, W e Y são raras e aparecem quase só em nomes e palavras de outras línguas. Dá
+    para usar isso a seu favor:
+  </p>
   <ul>
-    <li>Comece pelas vogais: A, E, I, O e U aparecem em quase toda palavra do português.</li>
-    <li>Depois vá às consoantes mais comuns: S, R, N, T, M e L.</li>
-    <li>Use a dica para pensar na categoria antes de arriscar letras raras.</li>
+    <li>Comece pelas vogais A, E e O. Elas aparecem em quase toda palavra e já mostram onde ficam as sílabas.</li>
+    <li>Depois vá às consoantes mais comuns: S, R, N, M, T e L. Deixe K, W e Y para o fim.</li>
+    <li>Conte os traços e leia a dica antes de chutar: o tamanho da palavra e a categoria já eliminam muitas opções.</li>
+    <li>Olhe o final: palavras em português costumam terminar em vogal ou em S, R, L, M e Z.</li>
+    <li>Pense nos pares de letras. Depois do Q quase sempre vem U. O H costuma aparecer no começo da palavra ou depois de C, L e N (CH, LH, NH). RR e SS só aparecem entre vogais.</li>
     <li>Com letras acentuadas, digite sem acento — o jogo compara do mesmo jeito.</li>
   </ul>
+
+  <h2>Em dupla, em família ou na sala de aula</h2>
+  <p>
+    Como a palavra é sorteada pelo jogo, ninguém precisa pensar numa palavra nem escondê-la. Em dupla,
+    no mesmo aparelho, há dois jeitos simples de jogar:
+  </p>
+  <ul>
+    <li><strong>Letra por letra:</strong> cada um escolhe uma letra na sua vez. Ganha quem completar a palavra; quem fizer o sexto erro perde a rodada.</li>
+    <li><strong>Rodada por rodada:</strong> cada um joga uma palavra inteira, e ganha a rodada quem terminar com menos erros. Combinem antes quantas rodadas valem, como uma melhor de cinco.</li>
+  </ul>
+  <p>
+    Com crianças, a forca ajuda a treinar leitura, vocabulário e ortografia. Leia a dica em voz alta,
+    peça que a criança diga palavras do tema antes de escolher letras e, no fim, confira com ela a
+    grafia que o jogo mostra, com acento. Animais e Frutas costumam ser os temas mais familiares para
+    os pequenos.
+  </p>
+  <p>
+    Em sala de aula, dá para projetar a tela e deixar a turma votar na próxima letra, ou dividir a
+    classe em grupos que jogam rodadas alternadas. Cada palavra pode puxar uma conversa sobre sílabas,
+    acentos e dígrafos como CH e NH.
+  </p>
+  <p>
+    A forca é um passatempo antigo de lápis e papel, passado de geração em geração: uma pessoa pensa
+    na palavra, desenha a forca e um traço para cada letra, e a outra tenta adivinhar. Se você gosta de
+    descobrir palavras, experimente também o <a href="/jogos/desvenda/">Desvenda</a>, o
+    <a href="/jogos/soletra/">Soletra</a> e o <a href="/jogos/caca-palavras/">Caça-palavras</a>.
+  </p>
 
   <h2>Perguntas frequentes</h2>
   <h3>Preciso instalar algo?</h3>
@@ -89,11 +160,25 @@ app: Forca | GameApplication
   </p>
   <h3>As palavras se repetem?</h3>
   <p>
-    Dentro do mesmo tema, podem: são listas curtas. Se quiser variedade, troque o tema em "Nova
-    palavra" a cada rodada.
+    Podem. Cada rodada sorteia uma palavra do tema ao acaso, sem lembrar das anteriores, e as listas
+    têm 7 ou 8 palavras, então a mesma pode sair duas vezes seguidas. Para variar, troque o tema no
+    seletor ao lado de "Nova palavra".
   </p>
-  <h3>Dá para jogar em duas pessoas?</h3>
+  <h3>Como funcionam os acentos e o Ç?</h3>
   <p>
-    Dá, revezando as tentativas no mesmo aparelho: quem descobrir a palavra antes dos seis erros ganha.
+    O teclado do jogo tem as 26 letras de A a Z, sem teclas para acento, til ou cedilha. Escolha a
+    letra sem acento: o A revela também Á, Â e Ã, e o C vale também para o Ç. No teclado do
+    computador funciona do mesmo jeito: digitar Ç ou uma letra acentuada conta como a letra sem
+    acento.
+  </p>
+  <h3>Trocar de palavra no meio da rodada conta como derrota?</h3>
+  <p>
+    Não. O jogo não tem placar: "Nova palavra", ou a troca de tema, sorteia outra palavra na hora, e a
+    anterior fica para trás sem ser revelada.
+  </p>
+  <h3>Tem som?</h3>
+  <p>
+    Tem efeitos curtos para nova palavra, acerto, erro, vitória e derrota. O botão Som, ao lado do
+    tema, liga e desliga tudo, e a escolha fica guardada neste navegador.
   </p>
 </article>

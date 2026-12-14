@@ -633,6 +633,60 @@ h1 {
   color: var(--primary);
 }
 
+/* ---------- Sobre o site e novidades ---------- */
+.sobre-novidades {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 18px;
+}
+.sobre-site,
+.novidades {
+  padding: clamp(22px, 3vw, 32px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+}
+.sobre-site h2,
+.novidades h2 {
+  margin: 0 0 14px;
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+.sobre-site p {
+  margin: 0 0 14px;
+  color: var(--text-2);
+}
+.novidades-lista {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.novidades-lista li {
+  display: grid;
+  grid-template-columns: 6.2em minmax(0, 1fr);
+  gap: 4px 12px;
+  align-items: baseline;
+  color: var(--text-2);
+}
+.novidades-lista time {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--link);
+}
+@media (max-width: 860px) {
+  .sobre-novidades {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 420px) {
+  .novidades-lista li {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ---------- Jogos em destaque (Android) ---------- */
 .destaques {
   display: grid;
