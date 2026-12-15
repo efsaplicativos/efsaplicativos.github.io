@@ -53,7 +53,7 @@ app: Lig 4 | GameApplication
 
   <div class="l4-cartao" id="l4-placar">
     <div class="l4-cartao-topo">
-      <h2>Placar</h2>
+      <h2>Placar do vermelho e do amarelo</h2>
       <button type="button" class="l4-link" id="l4-zerar">Zerar placar</button>
     </div>
     <div class="l4-numeros">
@@ -65,7 +65,7 @@ app: Lig 4 | GameApplication
 
   <div class="l4-cartao" id="l4-desempenho" hidden>
     <div class="l4-cartao-topo">
-      <h2>Seu desempenho no nível <span id="l4-desempenho-nivel">Médio</span></h2>
+      <h2>Suas partidas de Lig 4 no nível <span id="l4-desempenho-nivel">Médio</span></h2>
     </div>
     <div class="l4-numeros">
       <div class="l4-numero l4-cor-vitoria"><strong id="l4-vitorias">0</strong><span>Vitórias</span></div>
@@ -96,50 +96,50 @@ app: Lig 4 | GameApplication
     jogadores, as pessoas se alternam entre vermelho e amarelo.
   </p>
 
-  <h2>Modos e níveis</h2>
+  <h2>Contra o computador ou a dois</h2>
   <ul>
     <li><strong>Contra o computador:</strong> você começa e o computador responde com o amarelo, meio segundo depois.</li>
     <li><strong>Fácil:</strong> o computador joga numa coluna livre qualquer.</li>
     <li><strong>Médio:</strong> ele olha duas jogadas à frente e, de vez em quando, joga ao acaso para não parecer previsível.</li>
-    <li><strong>Difícil:</strong> ele olha cinco jogadas à frente, com uma busca que descarta os caminhos ruins (minimax com poda alfa-beta), e prefere o miolo do tabuleiro.</li>
+    <li><strong>Difícil:</strong> ele examina cinco jogadas adiante com minimax e poda alfa-beta, que deixa de lado os ramos sem futuro, e prefere o miolo do tabuleiro.</li>
     <li><strong>2 jogadores:</strong> duas pessoas no mesmo aparelho, com placar de vermelho, amarelo e empates que fica salvo.</li>
   </ul>
 
   <div class="anuncio" data-bloco="meio" hidden></div>
 
-  <h2>Dicas de estratégia</h2>
+  <h2>Dicas para ligar quatro primeiro</h2>
   <ol>
     <li><strong>Dispute o miolo.</strong> A coluna do centro participa de muito mais sequências de quatro do que as das pontas. Quem domina o centro tem mais caminhos para vencer.</li>
     <li><strong>Não deixe o adversário com três em linha e a ponta livre.</strong> Se ele já tem três peças seguidas, a casa do lado é a jogada mais urgente da partida.</li>
-    <li><strong>Crie duas ameaças de uma vez.</strong> Uma jogada que abre duas possibilidades de quatro ao mesmo tempo não pode ser bloqueada nas duas. É assim que se ganha de quem está atento.</li>
+    <li><strong>Monte duas ameaças na mesma jogada.</strong> Se uma peça abre dois caminhos para quatro ao mesmo tempo, o adversário só consegue fechar um deles. É assim que se ganha de quem está atento.</li>
     <li><strong>Olhe as diagonais.</strong> Quase todo mundo vigia a horizontal e esquece a diagonal, que é por onde as quatro costumam aparecer.</li>
     <li><strong>Cuide da altura das colunas.</strong> Empilhar peças numa coluna sem plano entrega espaço para o adversário crescer por cima. Prefira colunas com alturas diferentes.</li>
-    <li><strong>Use o Desfazer.</strong> Antes de a partida terminar, ele volta a última jogada (a sua e a do computador), para você testar outra ideia.</li>
+    <li><strong>Teste ideias com o Desfazer.</strong> Enquanto a partida não acaba, ele tira a sua última peça e a resposta do computador.</li>
   </ol>
 
   <h2>Perguntas frequentes</h2>
-  <h3>Dá para ganhar do computador no Difícil?</h3>
+  <h3>Até onde o computador do Lig 4 enxerga no Difícil?</h3>
   <p>
     Dá. O Difícil calcula cinco jogadas à frente, o que é bastante para uma partida casual, mas ele
     não é um solucionador perfeito como os programas de análise. Quem cria duas ameaças ao mesmo
     tempo costuma vencer.
   </p>
-  <h3>A partida e o placar ficam salvos?</h3>
+  <h3>O Lig 4 guarda a partida e o placar?</h3>
   <p>
-    Ficam, no seu navegador. A partida em andamento, o modo, o nível, o placar do modo de dois
-    jogadores e as últimas 200 partidas contra o computador continuam lá quando você volta. Nada é
-    enviado para nenhum servidor.
+    Guarda, neste navegador: a partida em andamento, o modo, o nível, o placar de vermelho e
+    amarelo e o resultado das 200 partidas mais recentes contra o computador.
   </p>
   <h3>Por que a peça cai sempre até o fundo?</h3>
   <p>
     Porque no Lig 4 a gravidade faz parte da regra: a peça só pode ocupar a casa livre mais baixa da
     coluna escolhida. É isso que faz o jogo ser de estratégia, e não de simples alinhamento.
   </p>
-  <h3>Tem som?</h3>
+  <h3>Que sons o Lig 4 faz?</h3>
   <p>
-    Tem: a peça caindo, o fim da partida e o desfazer, todos criados na hora pelo navegador, sem
-    baixar arquivo nenhum. O botão <strong>Som</strong>, embaixo do tabuleiro, liga e desliga os
-    efeitos, e a escolha fica guardada neste aparelho.
+    A peça dá um baque ao cair na coluna. No fim, toca uma fanfarra na vitória, um tom descendente
+    quando o computador ganha de você e um som curto no empate; desfazer e começar outra partida
+    também soam. O botão <strong>Som</strong>, embaixo do tabuleiro, desliga os efeitos só no
+    Lig 4.
   </p>
 </article>
 

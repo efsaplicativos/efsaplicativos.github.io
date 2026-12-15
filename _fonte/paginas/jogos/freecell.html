@@ -69,11 +69,11 @@ app: FreeCell | GameApplication
   <h2>Como jogar FreeCell</h2>
   <p>
     O FreeCell usa um baralho de 52 cartas, todas distribuídas viradas para cima em oito colunas: as
-    quatro primeiras com 7 cartas e as outras com 6. O objetivo é levar todas as cartas para as
-    quatro fundações, no alto à direita, uma para cada naipe, começando pelo Ás e subindo até o Rei.
+    quatro primeiras com 7 cartas e as outras com 6. A meta é subir as 52 cartas para as quatro
+    fundações, no alto à direita, uma por naipe, do Ás ao Rei.
   </p>
   <ul>
-    <li><strong>Nas colunas,</strong> uma carta vai sobre outra de valor um acima e de cor diferente: um 6 de copas, vermelho, vai sobre um 7 de espadas ou de paus.</li>
+    <li><strong>Nas oito colunas,</strong> as cartas descem em ordem, alternando as cores: um 9 de ouros vai sobre um 10 de paus ou de espadas.</li>
     <li><strong>As quatro células livres,</strong> no alto à esquerda, guardam uma carta cada uma, para tirá-la do caminho por um tempo.</li>
     <li><strong>Coluna vazia aceita qualquer carta,</strong> e não só o Rei.</li>
     <li><strong>Sequências inteiras</strong> em ordem, alternando as cores, passam de uma coluna para outra, desde que haja espaço para mover carta por carta (veja abaixo).</li>
@@ -91,7 +91,7 @@ app: FreeCell | GameApplication
 
   <div class="anuncio" data-bloco="meio" hidden></div>
 
-  <h2>Dicas para ganhar mais partidas</h2>
+  <h2>Dicas para resolver o FreeCell</h2>
   <ol>
     <li><strong>Pense antes da primeira jogada.</strong> Como todas as cartas estão à vista, dá para planejar: procure onde estão os Ases e os 2, e o que está em cima deles.</li>
     <li><strong>Economize as células.</strong> Cada célula ocupada diminui as sequências que você consegue mover. Use-as para liberar uma carta importante, não para guardar qualquer coisa.</li>
@@ -115,13 +115,12 @@ app: FreeCell | GameApplication
     distribuição, e dá para comparar uma partida com outra pessoa. Com "Jogar esta de novo", no
     fim, as mesmas cartas voltam para a mesa.
   </p>
-  <h3>Como funciona a dica?</h3>
+  <h3>O que a Dica do FreeCell mostra?</h3>
   <p>
-    O botão Dica procura uma solução completa a partir da posição em que você está e acende a primeira
-    jogada dela. Seguindo as dicas, quase sempre a partida chega ao fim. Se não achar uma solução em
-    poucos segundos, a dica mostra
-    uma jogada que ajuda, como liberar uma célula ou tirar uma carta do lugar errado. Pedir dica não
-    tem custo.
+    A Dica roda uma busca pela solução inteira, a partir da mesa como ela está, e acende a primeira
+    jogada desse caminho. Seguindo as dicas, quase sempre a partida chega ao fim. Se a busca não
+    achar a solução em poucos segundos, a dica mostra uma jogada que ajuda, como liberar uma célula
+    ou tirar uma carta do lugar errado. Ela pode ser usada quantas vezes você quiser.
   </p>
   <h3>Por que algumas cartas sobem sozinhas?</h3>
   <p>
@@ -136,10 +135,12 @@ app: FreeCell | GameApplication
     enquanto a aba está em segundo plano. Trocar de partida antes do fim registra a anterior como
     não terminada nas estatísticas.
   </p>
-  <h3>Dá para jogar no celular?</h3>
+  <h3>Como fica o FreeCell no celular em pé?</h3>
   <p>
-    Dá. A mesa se ajusta à largura da tela: toque numa carta para jogar ou arraste com o dedo. Os sons
-    são gerados pelo próprio navegador, e o botão Som liga e desliga os efeitos.
+    As oito colunas dividem a largura da tela. Com o celular em pé, as cartas ficam pequenas e sobra
+    altura, então as colunas podem descer mais e as cartas ficam mais afastadas, para o valor
+    aparecer. Um toque manda a carta para o melhor lugar; arrastando com o dedo, você escolhe o
+    destino. O botão Som desliga os efeitos de carta, dica, desfazer e vitória.
   </p>
 </article>
 

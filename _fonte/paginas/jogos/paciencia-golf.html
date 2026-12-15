@@ -105,15 +105,15 @@ app: Paciência Golf | GameApplication
     −4, a melhor marca possível é −16.
   </p>
   <p>
-    Para cada modo, as estatísticas guardam as partidas, as vitórias, a melhor pontuação, o melhor
-    tempo e a maior sequência de vitórias. Uma partida que acabou sem vitória entra com a pontuação
+    O Clássico e o Com volta têm estatísticas separadas: partidas, vitórias, melhor pontuação,
+    melhor tempo e maior sequência de vitórias. Uma partida que acabou sem vitória entra com a pontuação
     final quando você começa a próxima; uma partida abandonada no meio conta como não terminada, sem
     pontuação.
   </p>
 
   <div class="anuncio" data-bloco="meio" hidden></div>
 
-  <h2>Dicas para ganhar mais partidas</h2>
+  <h2>Dicas para limpar as sete colunas</h2>
   <ol>
     <li><strong>Olhe a mesa toda antes de virar o monte.</strong> Cada carta virada sem necessidade é uma carta a menos para salvar a partida no fim, e também um ponto a menos se você limpar a mesa.</li>
     <li><strong>Pense na carta que vai aparecer.</strong> Entre dois 8 que encaixam, jogue aquele cuja coluna revela uma carta que continua a sequência.</li>
@@ -133,7 +133,7 @@ app: Paciência Golf | GameApplication
     Como todas as cartas da mesa ficam à vista desde o começo, é uma paciência de planejamento, e a
     partida costuma durar poucos minutos.
   </p>
-  <h3>Toda partida tem solução?</h3>
+  <h3>Quantas partidas de Golf dá para ganhar?</h3>
   <p>
     Não. Medimos 500 partidas com a mesma busca que a dica usa, que conhece a ordem do monte e testa
     todas as ordens de jogadas: no Clássico, 237 delas (47%) têm solução; Com volta, 466 (93%). Nas
@@ -141,14 +141,14 @@ app: Paciência Golf | GameApplication
     nas colunas. Como você não vê o monte, a sua taxa de vitórias vai ficar abaixo desses números,
     mesmo jogando muito bem.
   </p>
-  <h3>Como funciona a dica?</h3>
+  <h3>Como a Dica do Golf escolhe a jogada?</h3>
   <p>
     O botão Dica testa todas as ordens de jogadas a partir da posição em que você está, olhando a
     ordem das cartas do monte, e acende a primeira jogada do melhor caminho: o que limpa as 7 colunas
     guardando o máximo de cartas no monte. Se não houver vitória dali para a frente, o jogo abre o
     aviso "Sem solução" e diz qual é a melhor pontuação que ainda dá para fazer; a partir daí, a dica
     mostra o caminho para essa pontuação. Quando a busca demora um pouco, o botão mostra
-    "Pensando…". Pedir dica não tem custo.
+    "Pensando…". A dica não piora a sua pontuação.
   </p>
   <h3>Por que uma carta não vai para a fundação?</h3>
   <p>
@@ -168,11 +168,12 @@ app: Paciência Golf | GameApplication
     histórico inteiro, junto com o tempo, e o Desfazer volta até a primeira carta mesmo depois de
     fechar e abrir a página de novo.
   </p>
-  <h3>Dá para jogar no celular?</h3>
+  <h3>Dá para ler as cartas do Golf num celular em pé?</h3>
   <p>
-    Dá. A mesa se ajusta à largura da tela: toque na carta para jogá-la ou arraste-a com o dedo até a
-    fundação. Com a tela deitada, as cartas ficam maiores. Os sons são gerados pelo próprio navegador,
-    e o botão Som liga e desliga os efeitos.
+    Dá. Cada carta das colunas mostra só a faixa de cima, com o valor e o naipe; quando as cartas
+    ficam pequenas, como no celular em pé, essa faixa cresce e o leque da fundação abre mais. Toque
+    na última carta de uma coluna para jogá-la ou arraste-a até a fundação. O botão Som desliga os
+    efeitos de virar o monte, jogar, desfazer e terminar a partida.
   </p>
 </article>
 
