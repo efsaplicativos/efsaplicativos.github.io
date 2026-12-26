@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidade | Crush Combat para iPhone e iPad — EFS Aplicativos</title>
+  <meta name="description" content="Como o Crush Combat para iPhone e iPad, jogo de luta por turnos da EFS Aplicativos, trata seus dados: Game Center, progresso no iCloud, partidas online no Firebase, anúncios do Google AdMob e compras pela App Store.">
+  <link rel="canonical" href="https://efsaplicativos.com.br/crush-combat/privacidade-iphone.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://efsaplicativos.com.br/crush-combat/privacidade-iphone.html">
+  <link rel="alternate" hreflang="en" href="https://efsaplicativos.com.br/crush-combat/privacy-iphone.html">
+  <link rel="alternate" hreflang="x-default" href="https://efsaplicativos.com.br/crush-combat/privacidade-iphone.html">
+  <link rel="stylesheet" href="privacidade.css">
+  <link rel="icon" type="image/png" sizes="512x512" href="../images/EfsAplicativos_4.png">
+    <!-- Google AdSense: precisa estar no <head> de todas as páginas -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4599982617961569"
+      crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="wrap">
+  <nav class="crumb" aria-label="Navegação">
+    <a class="brand" href="../index.html">EFS APLICATIVOS</a>
+    <a href="privacidade-iphone.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a>
+    <a href="privacy-iphone.html" hreflang="en" lang="en">English</a>
+    <a href="excluir-conta-iphone.html">Excluir conta</a>
+  </nav>
+  <main id="conteudo">
+    <header>
+      <p class="eyebrow">Crush Combat · EFS Aplicativos</p>
+      <h1>Política de privacidade</h1>
+      <p class="intro">Como o Crush Combat para iPhone e iPad trata seus dados: o que fica no aparelho, o que vai para o Game Center e o seu iCloud, o que passa pelo nosso banco de dados das partidas online e o que os anúncios e as compras usam.</p>
+      <p class="meta">Aplicativo para iPhone e iPad: <code>com.efsAplicativos.crushcombat</code><br>Última atualização: 26 de dezembro de 2026. A versão para Android tem a <a href="privacidade.html">sua própria política</a>.</p>
+    </header>
+    <div class="notice">Em resumo: o tutorial e o treino contra o bot funcionam sem conta. Para jogar com amigos e guardar o progresso na nuvem, o jogo usa o Game Center: recebe o seu apelido e um identificador de jogador, nunca o seu e-mail ou a sua senha. O jogo mostra anúncios do Google AdMob e tem compras opcionais pela App Store. A conta pode ser excluída dentro do próprio jogo. A EFS Aplicativos não vende dados pessoais.</div>
+    <section aria-labelledby="no-aparelho">
+      <h2 id="no-aparelho">1. O que fica no seu aparelho</h2>
+      <p>O perfil do jogador (moedas, gemas, lutadores e visuais liberados, compras, nível, experiência e troféus), os ajustes (efeitos sonoros, música, vibração e idioma), a indicação de que o tutorial já foi feito e o registro das últimas partidas (seção 5) ficam guardados no próprio aparelho. Apagar o app apaga essas informações do aparelho.</p>
+      <p>Se o backup do iPhone ou do iPad estiver ligado, esses dados podem fazer parte dele, como acontece com os outros apps. Isso se controla nos Ajustes do aparelho, não no jogo.</p>
+    </section>
+    <section aria-labelledby="conta">
+      <h2 id="conta">2. Conta do Game Center</h2>
+      <p>O jogo usa o <strong>Game Center</strong>, da Apple, para reconhecer você. Se o Game Center já estiver ligado no aparelho, o jogo entra sozinho quando você chega ao menu, depois do tutorial. Se não estiver, você pode entrar pelo botão <strong>Entrar no Game Center</strong> ou quando escolhe jogar com um amigo. Sem entrar, o tutorial e o treino contra o bot funcionam normalmente, e o progresso fica só no aparelho.</p>
+      <p>Ao entrar, a Apple informa ao jogo o seu <strong>apelido</strong> e um <strong>identificador de jogador</strong> do Game Center. Com eles, o jogo cria a sua conta no <strong>Firebase Authentication</strong> (serviço do Google usado pela EFS Aplicativos), que guarda um identificador da conta, o identificador do Game Center, o apelido e as datas de criação e do último acesso. O jogo não pede nem recebe o seu e-mail, o seu telefone, a sua senha ou a sua lista de amigos.</p>
+    </section>
+    <section aria-labelledby="nuvem">
+      <h2 id="nuvem">3. Progresso no iCloud e placares</h2>
+      <p>Com o Game Center conectado e o iCloud ligado, uma cópia do perfil do jogador (moedas, gemas, lutadores e visuais liberados, compras, nível, experiência e troféus) é guardada nos <strong>jogos salvos do Game Center</strong>, que ficam no iCloud da sua Conta Apple. Assim o progresso volta ao reinstalar o jogo ou trocar de aparelho. Essa cópia fica no seu iCloud, não num servidor da EFS Aplicativos.</p>
+      <p>O seu nível e os seus troféus também vão para os <strong>placares</strong> do Game Center. Segundo a Apple, o apelido, o avatar e as pontuações são visíveis para todos os usuários do Game Center. As outras opções de compartilhamento ficam em <strong>Ajustes &gt; Game Center</strong>.</p>
+      <p>O que a Apple faz com esses dados está em <a href="https://www.apple.com/legal/privacy/data/pt-br/game-center/">Game Center e Privacidade</a> e na <a href="https://www.apple.com/br/legal/privacy/">política de privacidade da Apple</a>.</p>
+    </section>
+    <section aria-labelledby="online">
+      <h2 id="online">4. Partidas online e sala com amigo</h2>
+      <p>As partidas entre jogadores (hoje, a sala com um amigo pelo código de 6 números) passam pelo <strong>Firebase Realtime Database</strong>, o banco de dados do Google usado pelo jogo. Para montar a sala e sincronizar a luta, ele guarda:</p>
+      <ul>
+        <li>o identificador da sua conta, o seu apelido, o lutador escolhido, o nível, os troféus e a versão das regras do jogo;</li>
+        <li>o código da sala, o horário de criação, as jogadas de cada turno, se cada jogador está conectado, o resultado da luta e o pedido de revanche.</li>
+      </ul>
+      <p>O seu adversário vê o seu apelido, o seu lutador, o seu nível e os seus troféus. Quem joga no iPhone ou no iPad pode enfrentar quem joga no Android. A sala com amigo é só diversão: não dá moedas nem troféus.</p>
+      <p>Para mandar o código da sala, o jogo abre a janela de compartilhar do próprio aparelho, e é você quem escolhe o app e a pessoa. O jogo não vê os seus contatos nem para quem o código foi enviado.</p>
+    </section>
+    <section aria-labelledby="registro">
+      <h2 id="registro">5. Registro das partidas (diagnóstico)</h2>
+      <p>Depois de cada luta, o jogo anota um resumo da partida no aparelho e, quando você está com a conta conectada, envia esse resumo ao Firebase Realtime Database, ligado à sua conta. O resumo tem: data e hora, versão do jogo, modelo do aparelho, modo (tutorial, treino ou online), tipo de adversário (bot fácil, médio ou difícil, ou jogador), sala, lutadores, resultado, vencedor, motivo do fim da luta, duração, número de jogadas e eventuais falhas de sincronização ou abandono.</p>
+      <p>Esses registros servem para encontrar erros, equilibrar os lutadores e corrigir problemas de conexão. O Crush Combat não usa o Firebase Analytics nem o Crashlytics.</p>
+    </section>
+    <section aria-labelledby="anuncios">
+      <h2 id="anuncios">6. Anúncios (Google AdMob) e rastreamento</h2>
+      <p>O jogo mostra um banner no menu principal e anúncios em tela cheia entre as lutas (nunca no meio de uma luta), e oferece, se você quiser, um vídeo premiado que dobra as moedas da luta. Os anúncios são fornecidos pelo <strong>Google AdMob</strong>. Para escolher, mostrar e medir os anúncios e evitar fraudes, o código de anúncios do Google, que vai dentro do jogo, pode coletar e enviar ao Google:</p>
+      <ul>
+        <li>o endereço IP, que dá a localização aproximada;</li>
+        <li>o identificador de publicidade do aparelho (IDFA), só se você permitir o rastreamento, e outros identificadores do app ou do aparelho;</li>
+        <li>as interações com o jogo e com os anúncios, como a abertura do app e os anúncios vistos e tocados;</li>
+        <li>dados de desempenho e de falhas do app.</li>
+      </ul>
+      <p>Suas escolhas:</p>
+      <ul>
+        <li><strong>Rastreamento:</strong> antes do primeiro anúncio, o iPhone ou o iPad pergunta se você permite que o jogo rastreie suas atividades em apps e sites de outras empresas. Se você não permitir, o identificador de publicidade não é usado, os anúncios continuam aparecendo e o jogo funciona do mesmo jeito. Você muda a escolha em <strong>Ajustes &gt; Privacidade e Segurança &gt; Rastreamento</strong>.</li>
+        <li><strong>Consentimento:</strong> onde a lei exige (por exemplo, no Espaço Econômico Europeu e no Reino Unido), o jogo mostra a mensagem de consentimento do Google, e você pode mudar a escolha a qualquer momento em <strong>Configurações &gt; Privacidade dos anúncios</strong>, dentro do jogo.</li>
+        <li><strong>Sem anúncios:</strong> qualquer compra feita com dinheiro no jogo (inclusive o item Sem anúncios) remove o banner e os anúncios entre as lutas. O vídeo premiado continua disponível, sempre opcional.</li>
+      </ul>
+      <p>Saiba mais em <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">Como o Google usa as informações de sites ou apps que usam nossos serviços</a> e na <a href="https://policies.google.com/privacy?hl=pt-BR">política de privacidade do Google</a>.</p>
+    </section>
+    <section aria-labelledby="compras">
+      <h2 id="compras">7. Compras no jogo</h2>
+      <p>O jogo é gratuito e tem compras opcionais (como moedas, gemas, pacotes e Sem anúncios). O pagamento é feito na tela da própria App Store: o jogo nunca vê seus dados de pagamento. A Apple informa ao jogo apenas o produto comprado e os dados da transação, para entregar o item. O item Sem anúncios volta em outro aparelho com a mesma Conta Apple, também pelo botão <strong>Restaurar compras</strong>, em Configurações.</p>
+      <p>A conversa com a App Store é feita pela biblioteca de compras da Unity (Unity In-App Purchasing), que vai dentro do jogo. Segundo a Unity, essa biblioteca coleta, quando há uma compra, dados para o serviço funcionar e para relatórios de receita:</p>
+      <ul>
+        <li>a compra: produto, preço e dados da transação devolvidos pela loja;</li>
+        <li>identificadores do aparelho, da instalação e da sessão;</li>
+        <li>dados técnicos: modelo do aparelho, versão do sistema, idioma e região;</li>
+        <li>o país aproximado, obtido pelo endereço IP.</li>
+      </ul>
+      <p>Segundo a Unity, esses dados não são usados para rastreamento. O que ela faz com eles segue a <a href="https://unity.com/legal/privacy-policy">política de privacidade da Unity</a>, e o que a Apple faz com os dados da compra segue a <a href="https://www.apple.com/br/legal/privacy/">política de privacidade da Apple</a>.</p>
+    </section>
+    <section aria-labelledby="servicos">
+      <h2 id="servicos">8. Serviços usados e compartilhamento</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Função</th><th scope="col">Serviço</th><th scope="col">Dados</th></tr></thead>
+          <tbody>
+            <tr><td>Entrar, jogos salvos e placares</td><td>Game Center e iCloud (Apple)</td><td>Seções 2 e 3</td></tr>
+            <tr><td>Conta do jogo, partidas online e registro das partidas</td><td>Firebase Authentication e Firebase Realtime Database (Google)</td><td>Seções 2, 4 e 5</td></tr>
+            <tr><td>Anúncios e mensagem de consentimento</td><td>Google AdMob e plataforma de mensagens de consentimento do Google</td><td>Seção 6</td></tr>
+            <tr><td>Compras</td><td>App Store (Apple) e Unity In-App Purchasing</td><td>Seção 7</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A EFS Aplicativos não vende dados pessoais e não os compartilha com outras empresas além dos serviços acima, que tratam os dados para prestar o serviço ao jogo ou, no caso do Game Center, dos anúncios e das compras, também como responsáveis próprios, segundo as políticas deles. Dados podem ser informados a autoridades quando a lei exigir. Como em qualquer conexão, esses serviços recebem também o endereço IP do aparelho. Os servidores da Apple, do Google e da Unity podem ficar fora do Brasil; nesses casos, a transferência segue as garantias previstas nas políticas desses serviços e na lei.</p>
+    </section>
+    <section aria-labelledby="seguranca">
+      <h2 id="seguranca">9. Segurança</h2>
+      <p>Toda a comunicação do jogo com esses serviços é criptografada em trânsito. O banco de dados das partidas exige login e tem regras de acesso que limitam o que cada conta pode ler e gravar. Nenhum sistema é totalmente seguro, mas a EFS Aplicativos mantém o acesso aos dados restrito ao necessário para manter o jogo.</p>
+    </section>
+    <section aria-labelledby="prazo">
+      <h2 id="prazo">10. Por quanto tempo os dados ficam guardados</h2>
+      <ul>
+        <li><strong>No aparelho:</strong> até você apagar o app ou excluir a conta dentro do jogo.</li>
+        <li><strong>Conta do jogo e registro das partidas (Firebase):</strong> enquanto forem necessários para o jogo online e para corrigir problemas. São apagados na hora quando você exclui a conta dentro do jogo.</li>
+        <li><strong>Salas de partidas online (Firebase):</strong> as salas de quem excluiu a conta são apagadas em até 30 dias. Até lá, fica guardado também o pedido de exclusão, com o identificador da conta e o horário. A EFS Aplicativos também apaga registros antigos que não são mais necessários.</li>
+        <li><strong>Perfil no iCloud:</strong> fica no seu iCloud até você excluir a conta dentro do jogo ou apagá-lo do iCloud.</li>
+        <li><strong>Placares do Game Center, anúncios e compras:</strong> seguem os prazos das políticas da Apple, do Google e da Unity.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="direitos">
+      <h2 id="direitos">11. Seus direitos e a exclusão da conta</h2>
+      <p>Você pode excluir a conta sem falar com ninguém: no jogo, abra <strong>Configurações &gt; Excluir conta</strong>, toque em <strong>Excluir tudo</strong> e toque de novo para confirmar. Isso apaga a conta do jogo, o registro das partidas, o perfil no iCloud e o progresso do aparelho. Os detalhes, e o pedido por e-mail para quem não tem mais o jogo, estão em <a href="excluir-conta-iphone.html">Excluir sua conta e seus dados</a>.</p>
+      <p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e de leis equivalentes, você também pode pedir a confirmação de que tratamos seus dados, o acesso a eles, a correção, a anonimização, o bloqueio ou a exclusão, a portabilidade, informações sobre o compartilhamento e a revogação de um consentimento. Os pedidos são atendidos pelo e-mail <a href="mailto:efsaplicativos@hotmail.com">efsaplicativos@hotmail.com</a>, depois de confirmar que a conta é sua.</p>
+    </section>
+    <section aria-labelledby="permissoes">
+      <h2 id="permissoes">12. Permissões</h2>
+      <p>A única permissão que o jogo pede é a do <strong>rastreamento</strong>, usada pelos anúncios e explicada na seção 6. O jogo funciona do mesmo jeito se você não permitir.</p>
+      <p>O jogo não pede acesso à localização, à câmera, ao microfone, às fotos, aos contatos nem à lista de amigos do Game Center, e não mostra notificações.</p>
+    </section>
+    <section aria-labelledby="criancas">
+      <h2 id="criancas">13. Crianças</h2>
+      <p>O Crush Combat não é dirigido a crianças menores de 13 anos e não pede a idade de ninguém. Se você é responsável por uma criança menor de 13 anos que usou o jogo com uma conta, exclua a conta dentro do jogo ou escreva para <a href="mailto:efsaplicativos@hotmail.com">efsaplicativos@hotmail.com</a> para excluirmos os dados.</p>
+    </section>
+    <section aria-labelledby="mudancas">
+      <h2 id="mudancas">14. Mudanças nesta política</h2>
+      <p>Se o jogo passar a tratar dados de outra forma, esta página será atualizada antes da versão nova sair, com a data nova no topo.</p>
+    </section>
+    <section aria-labelledby="contato">
+      <h2 id="contato">15. Contato</h2>
+      <p>A EFS Aplicativos é responsável pelo Crush Combat e pelos dados tratados no banco das partidas. Dúvidas e pedidos sobre privacidade: <a href="mailto:efsaplicativos@hotmail.com">efsaplicativos@hotmail.com</a>. Veja também os <a href="../termos/">Termos de uso</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <p><strong>EFS Aplicativos · Crush Combat</strong><br>Contato: <a href="mailto:efsaplicativos@hotmail.com">efsaplicativos@hotmail.com</a></p>
+    <div class="footer-links"><a href="privacidade-iphone.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a><a href="privacy-iphone.html" hreflang="en" lang="en">English</a><a href="excluir-conta-iphone.html">Excluir conta</a></div>
+  </footer>
+</div>
+</body>
+</html>
